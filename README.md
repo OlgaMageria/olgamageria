@@ -1,31 +1,39 @@
-<h1 align="center">Hi 👋, I'm Olga</h1>
-<h3 align="center">A passionate backend developer from Ukraine</h3>
+<img src="assets/hero.svg" width="840" alt="Olga Mageria, Python developer. Backend for AI agent platforms. The sunflower has one seed for every commit I have made to EpicStaff.">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=olgamageria&label=Profile%20views&color=0e75b6&style=flat" alt="olgamageria" /> </p>
-
-- 🔭 I’m currently working on [EpicStaff](https://github.com/EpicStaff)
-
-- 👨‍💻 All of my projects are available at [https://olgamageria.github.io/](https://olgamageria.github.io/)
-
-- 📝 I regularly write articles on [www.linkedin.com/in/olga-mageria](www.linkedin.com/in/olga-mageria)
-
-- 💬 Ask me about **Python**
-
-- 📫 How to reach me **olgamageria@gmail.com**
-
-- 📄 Know about my experiences [https://docs.google.com/uc?export=download&id=1LCTVBoePeovv7nbkth_VQlqAkqc5U_C5](https://docs.google.com/uc?export=download&id=1LCTVBoePeovv7nbkth_VQlqAkqc5U_C5)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/olga-mageria" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="olga-mageria" height="30" width="40" /></a>
+<p>
+<a href="https://olgamageria.github.io/"><img src="assets/button-portfolio.svg" height="54" alt="Portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/olga-mageria"><img src="assets/button-linkedin.svg" height="54" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:olgamageria@gmail.com"><img src="assets/button-email.svg" height="54" alt="Email"></a>&nbsp;
+<a href="https://docs.google.com/uc?export=download&id=1LCTVBoePeovv7nbkth_VQlqAkqc5U_C5"><img src="assets/button-cv.svg" height="54" alt="Download CV"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> </p>
+I'm a Python developer at HYS Enterprise, building the backend of [EpicStaff](https://github.com/EpicStaff/EpicStaff), a self-hosted platform for running AI agents. Before Python, I was an economist at a bank and then a head accountant.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=olgamageria&show_icons=true&locale=en&layout=compact" alt="olgamageria" /></p>
+## My work on EpicStaff
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=olgamageria&show_icons=true&locale=en" alt="olgamageria" /></p>
+<a href="https://github.com/EpicStaff/EpicStaff/commits/developer?author=OlgaMageriaHYS"><img src="assets/epicstaff.svg" width="840" alt="My EpicStaff commits by month and by type: fixes, features, refactoring, tests and docs"></a>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=olgamageria&" alt="olgamageria" /></p>
+Some recent pull requests:
 
+- **[Model allowlist](https://github.com/EpicStaff/EpicStaff/pull/1602):** each organization decides which AI models its people can use
+- **[Prompt caching](https://github.com/EpicStaff/EpicStaff/pull/1636):** caching for Anthropic models, set in the LLM config
+- **[Model catalog](https://github.com/EpicStaff/EpicStaff/pull/1670):** LiteLLM upgrade that adds decision models
+
+## Stack
+
+<img src="assets/stack.svg" width="840" alt="Client: REST, Swagger, Postman. API: Python, Django, DRF, FastAPI, Flask. AI layer: LiteLLM, MCP. Data: PostgreSQL, Redis, SQLAlchemy, Alembic. Around it all: Docker, Linux, Git, CI/CD.">
+
+## Projects
+
+<p>
+<a href="https://github.com/OlgaMageria/cat_spy_app"><img src="assets/project-cat-spy-api.svg" width="417" alt="Cat Spy API: FastAPI backend that lets an AI assistant query its database over MCP"></a>
+<a href="https://github.com/OlgaMageria/Parking-management-system"><img src="assets/project-parking.svg" width="417" alt="Parking system: reads licence plates with computer vision and starts the parking session"></a>
+<a href="https://github.com/OlgaMageria/PhotoShare-by-Rapid-Creators"><img src="assets/project-photo-share.svg" width="417" alt="Photo Share: team project for uploading, tagging, searching and rating photos"></a>
+<a href="https://github.com/OlgaMageria/Culinary-Hub-recipe-app"><img src="assets/project-culinary-hub.svg" width="417" alt="Culinary Hub: Django recipe community with ratings, comments and moderation"></a>
+</p>
+
+## From economics to Python
+
+<img src="assets/path.svg" width="840" alt="2005 to 2010 Master's in Cybernetic Economy. 2014 to 2019 economist at Oschadbank. 2019 to 2022 head accountant. 2023 to 2024 Python course at GoIT. 2024 to 2025 junior Python developer at Computools. 2026 to now junior Python developer at HYS Enterprise.">
+
+<sub>The pictures on this page are drawn in Python by <a href="scripts/build_assets.py">build_assets.py</a> and refreshed every week.</sub>
